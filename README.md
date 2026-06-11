@@ -4,6 +4,8 @@ A full character design game for **Lili** (age 5) — skin tone, hair, makeup, c
 
 **Current version:** **v1.0.0**
 
+Live: https://mrbiggles524.github.io/lili-makeup/
+
 ## Play locally
 
 ```powershell
