@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <title>Lili Makeup ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bubblegum+Sans&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script src="version.js?v=1.0.0"></script>
+  <link rel="stylesheet" href="styles.css?v=1.0.0" />
+</head>
+<body>
+  <div class="sparkles" aria-hidden="true"></div>
+
+  <header class="header">
+    <h1>✨ Lili Makeup ✨</h1>
+    <p class="header__sub">Design your look — hair, makeup, clothes &amp; more!</p>
+    <p class="version-badge" id="versionBadge">v…</p>
+  </header>
+
+  <main class="game">
+    <section class="stage">
+      <div class="stage__frame" id="stageFrame">
+        <p class="stage__name">Hi, I'm <strong>Lili</strong>! 💗</p>
+        <div class="doll-wrap" id="dollWrap">
+          <svg class="doll" id="liliDoll" viewBox="0 0 300 450" xmlns="http://www.w3.org/2000/svg" aria-label="Lili character">
+            <defs>
+              <linearGradient id="rainbowHair" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#ff6eb4"/>
+                <stop offset="25%" stop-color="#ffd93d"/>
+                <stop offset="50%" stop-color="#5cd85a"/>
+                <stop offset="75%" stop-color="#4d96ff"/>
+                <stop offset="100%" stop-color="#c56cf0"/>
+              </linearGradient>
+            </defs>
+            <g id="layer-wings"></g>
+            <g id="layer-hair-back"></g>
+            <g id="layer-body"></g>
+            <g id="layer-bottom"></g>
+            <g id="layer-top"></g>
+            <g id="layer-shoes"></g>
+            <g id="layer-makeup"></g>
+            <g id="layer-hair-front"></g>
+            <g id="layer-neck"></g>
+            <g id="layer-face-acc"></g>
+            <g id="layer-head-acc"></g>
+            <g id="layer-hand"></g>
+          </svg>
+        </div>
+      </div>
+
+      <div class="stage__actions">
+        <button class="act act--ghost" id="btnUndo" type="button">↩ Undo</button>
+        <button class="act act--ghost" id="btnReset" type="button">🔄 Start Over</button>
+        <button class="act act--magic" id="btnRandom" type="button">🎲 Surprise Me!</button>
+        <button class="act act--save" id="btnSave" type="button">📸 Save My Look</button>
+      </div>
+    </section>
+
+    <section class="picker">
+      <div class="cat-tabs" id="catTabs" role="tablist"></div>
+      <div class="picker__panel" id="pickerPanel">
+        <h2 class="picker__title" id="pickerTitle">Pick something!</h2>
+        <div class="picker__grid" id="pickerGrid"></div>
+        <div class="color-row" id="colorRow" hidden>
+          <p class="color-row__label" id="colorLabel">Color</p>
+          <div class="color-swatches" id="colorSwatches"></div>
+        </div>
+        <div class="makeup-panel" id="makeupPanel" hidden>
+          <div class="makeup-group">
+            <p>💋 Lips</p>
+            <div class="color-swatches" id="lipSwatches"></div>
+          </div>
+          <div class="makeup-group">
+            <p>🌸 Blush</p>
+            <div class="color-swatches" id="blushSwatches"></div>
+          </div>
+          <div class="makeup-group">
+            <p>✨ Eyeshadow</p>
+            <div class="color-swatches" id="shadowSwatches"></div>
+          </div>
+          <div class="makeup-group">
+            <p>💅 Nails</p>
+            <div class="color-swatches" id="nailSwatches"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="app-foot">
+    <span>Made for <strong>Lili</strong> 💗 · Age 5</span>
+    <strong class="version-foot" id="versionFoot">v…</strong>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="wardrobe.js?v=1.0.0"></script>
+  <script src="app.js?v=1.0.0"></script>
+</body>
+</html>
